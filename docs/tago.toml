@@ -1,0 +1,10 @@
+title       = "yf"
+baseURL     = "https://yahoofinance-cli.tamnd.com/"
+description = "Get Yahoo Finance stock quotes"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/yahoofinance-cli"
