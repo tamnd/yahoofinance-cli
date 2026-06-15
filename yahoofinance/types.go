@@ -2,20 +2,20 @@ package yahoofinance
 
 // Quote is the record emitted for a stock quote.
 type Quote struct {
-	Symbol        string  `json:"symbol"`
-	ShortName     string  `json:"short_name"`
-	Price         float64 `json:"price"`
-	PreviousClose float64 `json:"previous_close"`
-	Change        float64 `json:"change"`
-	ChangePercent float64 `json:"change_percent"`
-	DayHigh       float64 `json:"day_high"`
-	DayLow        float64 `json:"day_low"`
-	Volume        int64   `json:"volume"`
-	MarketCap     int64   `json:"market_cap"`
-	Week52High    float64 `json:"week52_high"`
-	Week52Low     float64 `json:"week52_low"`
-	Currency      string  `json:"currency"`
-	Exchange      string  `json:"exchange"`
+	Symbol        string  `json:"symbol"         kit:"id" table:"symbol"`
+	ShortName     string  `json:"short_name"              table:"name"`
+	Price         float64 `json:"price"                   table:"price"`
+	PreviousClose float64 `json:"previous_close"          table:"prev_close"`
+	Change        float64 `json:"change"                  table:"change"`
+	ChangePercent float64 `json:"change_percent"          table:"change%"`
+	DayHigh       float64 `json:"day_high"                table:"high"`
+	DayLow        float64 `json:"day_low"                 table:"low"`
+	Volume        int64   `json:"volume"                  table:"volume"`
+	MarketCap     int64   `json:"market_cap"              table:"market_cap"`
+	Week52High    float64 `json:"week52_high"             table:"52w_high"`
+	Week52Low     float64 `json:"week52_low"              table:"52w_low"`
+	Currency      string  `json:"currency"                table:"currency"`
+	Exchange      string  `json:"exchange"                table:"exchange"`
 }
 
 // SearchResult is the record emitted for a ticker search result.
